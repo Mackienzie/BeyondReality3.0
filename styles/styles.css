@@ -1,0 +1,178 @@
+
+@import url("./database.css");
+
+body {
+    background-color: #070b14;
+    color: #edf4ff;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.scratch-header {
+    position: relative;
+    padding: 65px 25px;
+    text-align: center;
+    background: linear-gradient(
+        135deg,
+        #0b1426,
+        #25204c
+    );
+}
+
+.scratch-content {
+    max-width: 1250px;
+    margin: 0 auto;
+    padding: 30px;
+}
+
+.scratch-section {
+    position: relative;
+    margin: 35px 0;
+    padding: 28px;
+    border: 1px solid #263b59;
+    border-radius: 12px;
+    background-color: #101827;
+}
+
+.scratch-navigation {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    padding: 20px;
+}
+
+.power-list {
+    padding-left: 30px;
+    color: #dbe9ff;
+}
+
+.power-list li {
+    margin-bottom: 10px;
+}
+
+.video-wrapper {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+}
+
+.video-wrapper iframe {
+    width: 100%;
+    height: 100%;
+    border: 0;
+    border-radius: 10px;
+}
+
+.tableau-wrapper {
+    width: 100%;
+    overflow: auto;
+    min-height: 200px;
+}
+
+.scratch-image {
+    width: 100%;
+    max-height: 450px;
+    object-fit: contain;
+    border-radius: 10px;
+}
+
+.back-to-top {
+    display: inline-block;
+    padding: 12px 20px;
+    background-color: #172e50;
+    border: 1px solid #479cff;
+    border-radius: 6px;
+    color: #ffffff;
+}
+
+@media (max-width: 600px) {
+    .scratch-content {
+        padding: 15px;
+    }
+
+    .scratch-section {
+        padding: 18px;
+    }
+}
+
+/* ========================================
+   DATABASE IMAGE DISPLAY
+======================================== */
+
+.character-art {
+    position: relative;
+    width: 100%;
+    height: 320px;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #111827;
+}
+
+.character-art img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center top;
+    transition: transform 0.3s ease;
+}
+
+.character-initials {
+    font-size: 3rem;
+    font-weight: bold;
+    color: #479cff;
+}
+
+.card:hover .character-art img {
+    transform: scale(1.05);
+}
+
+.card {
+    overflow: hidden;
+}
+
+.tier-character {
+    display: inline-flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    gap: 6px;
+}
+
+.tier-character img {
+    border: 1px solid #334155;
+    border-radius: 6px;
+}
+
+#hunter-profile .character-art {
+    height: 550px;
+}
+
+@media (max-width: 768px) {
+    .character-art {
+        height: 260px;
+    }
+
+    #hunter-profile .character-art {
+        height: 400px;
+    }
+}
+
+
+/* =========================================
+   HUNTER PROFILE IMAGE FIX
+   ========================================= */
+
+body.hunter-profile-page main img {
+    display: block;
+    width: 100%;
+    height: auto !important;
+    max-height: none !important;
+    aspect-ratio: auto !important;
+    object-fit: contain !important;
+    object-position: center;
+    border-radius: 12px;
+}

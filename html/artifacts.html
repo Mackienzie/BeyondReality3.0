@@ -1,0 +1,48 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Artifacts | ShadowDB</title>
+
+    <link rel="stylesheet" href="../styles/database.css">
+    <script src="../scripts/database.js" defer></script>
+</head>
+
+<body>
+
+<header id="site-header"></header>
+
+<main class="container">
+
+    <p class="eyebrow">Equipment Archives</p>
+
+    <h1>Artifact Database</h1>
+
+    <p class="subtitle">
+        Explore artifact sets and combat specializations.
+    </p>
+
+    <div class="filters">
+        <input type="search"
+               id="catalog-search"
+               placeholder="Search artifacts..."
+               aria-label="Search artifacts">
+    </div>
+
+    <div class="grid"
+         id="catalog"
+         data-file="artifacts.json">
+        Loading artifacts...
+    </div>
+
+</main>
+
+<footer id="site-footer"></footer>
+
+</body>
+</html>

@@ -1,0 +1,87 @@
+[
+    {
+        "id": "burning-blessing",
+        "name": "Burning Blessing",
+        "rank": "SSR",
+        "rarity": "Legendary",
+        "type": "Support",
+        "category": "Support",
+        "image": "burning-blessing.jpg.jpe",
+        "description": "An artifact set designed to strengthen support hunters and improve the combat effectiveness of their teammates.",
+        "effect": "Increases team damage and support effectiveness.",
+        "bonuses": [
+            "Increased Support Effectiveness",
+            "Increased Team Damage",
+            "Enhanced Team Performance"
+        ],
+        "recommendedFor": ["Healer", "Support"]
+    },
+    {
+        "id": "burning-curse",
+        "name": "Burning Curse",
+        "rank": "SSR",
+        "rarity": "Legendary",
+        "type": "Offensive",
+        "category": "Offensive",
+        "image": "burning-curse.jpg.jpe",
+        "description": "A powerful offensive artifact set designed for hunters specializing in dealing damage.",
+        "effect": "Increases damage output while introducing additional combat risk.",
+        "bonuses": [
+            "Increased Attack Damage",
+            "Enhanced Offensive Power",
+            "Increased Damage Output"
+        ],
+        "recommendedFor": ["Fighter", "Assassin", "Mage"]
+    },
+    {
+        "id": "burning-greed",
+        "name": "Burning Greed",
+        "rank": "SSR",
+        "rarity": "Legendary",
+        "type": "Breaker",
+        "category": "Breaker",
+        "image": "burning-greed.jpg.jpe",
+        "description": "An artifact set designed for hunters who specialize in breaking enemy defenses.",
+        "effect": "Enhances combat performance when breaking enemy defenses.",
+        "bonuses": [
+            "Enhanced Break Effectiveness",
+            "Increased Critical Performance",
+            "Improved Combat Efficiency"
+        ],
+        "recommendedFor": ["Tank", "Fighter"]
+    },
+    {
+        "id": "solid-analysis",
+        "name": "Solid Analysis",
+        "rank": "SSR",
+        "rarity": "Legendary",
+        "type": "Breaker",
+        "category": "Breaker",
+        "image": "solid-analysis.jpg.jpe",
+        "description": "A specialized artifact set that improves a hunter's ability to break enemy defenses.",
+        "effect": "Increases the effectiveness of break attacks.",
+        "bonuses": [
+            "Increased Break Damage",
+            "Enhanced Defense Breaking",
+            "Improved Boss Combat"
+        ],
+        "recommendedFor": ["Tank", "Fighter"]
+    },
+    {
+        "id": "toughness",
+        "name": "Toughness",
+        "rank": "SSR",
+        "rarity": "Legendary",
+        "type": "Offensive",
+        "category": "Offensive",
+        "image": "toughness.jpg.jpe",
+        "description": "An offensive artifact set focused on increasing critical hit performance.",
+        "effect": "Improves critical hit rate and critical hit damage.",
+        "bonuses": [
+            "Increased Critical Hit Rate",
+            "Increased Critical Hit Damage",
+            "Enhanced Offensive Performance"
+        ],
+        "recommendedFor": ["Fighter", "Assassin", "Ranger"]
+    }
+]

@@ -1,0 +1,74 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Hunters | ShadowDB</title>
+
+    <link rel="stylesheet" href="../styles/database.css">
+    <script src="../scripts/database.js" defer></script>
+</head>
+
+<body>
+
+<header id="site-header"></header>
+
+<main class="container">
+
+    <p class="eyebrow">Character Archives</p>
+
+    <h1>Hunter Database</h1>
+
+    <p class="subtitle">
+        Search and filter characters from Solo Leveling.
+    </p>
+
+    <div class="filters">
+
+        <input type="search"
+               id="search"
+               placeholder="Search characters..."
+               aria-label="Search characters">
+
+        <select id="element" aria-label="Element">
+            <option value="">All Elements</option>
+            <option>Fire</option>
+            <option>Water</option>
+            <option>Wind</option>
+            <option>Light</option>
+            <option>Dark</option>
+        </select>
+
+        <select id="rank" aria-label="Rarity">
+            <option value="">All Rarities</option>
+            <option>SSR</option>
+            <option>SR</option>
+        </select>
+
+        <select id="role" aria-label="Combat role">
+            <option value="">All Roles</option>
+            <option>Fighter</option>
+            <option>Tank</option>
+            <option>Mage</option>
+            <option>Healer</option>
+            <option>Assassin</option>
+            <option>Ranger</option>
+        </select>
+
+    </div>
+
+    <p id="result-count"></p>
+
+    <div class="grid" id="hunter-grid">
+        Loading hunters...
+    </div>
+
+</main>
+
+<footer id="site-footer"></footer>
+
+</body>
+</html>

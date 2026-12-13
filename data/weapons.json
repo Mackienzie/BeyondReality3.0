@@ -1,0 +1,68 @@
+[
+    {
+        "id": "demonic-plum-flower-sword",
+        "name": "Demonic Plum Flower Sword",
+        "rank": "SSR",
+        "rarity": "SSR",
+        "element": "Dark",
+        "type": "Sword",
+        "image": "demonic-plum-flower-sword.jpg.jpe",
+        "description": "A powerful demonic sword specializing in swift attacks and critical damage.",
+        "abilities": ["Plum Flower", "Critical Damage", "Enhanced Swordsmanship"]
+    },
+    {
+        "id": "demon-kings-longsword",
+        "name": "Demon King's Longsword",
+        "rank": "SSR",
+        "rarity": "SSR",
+        "element": "Wind",
+        "type": "Longsword",
+        "image": "demon-kings-longsword.jpg.png",
+        "description": "A legendary longsword obtained from the Demon King, imbued with lightning.",
+        "abilities": ["Lightning Attacks", "Counterattack", "Enhanced Defense"]
+    },
+    {
+        "id": "moonshadow",
+        "name": "Moonshadow",
+        "rank": "SSR",
+        "rarity": "SSR",
+        "element": "Dark",
+        "type": "Dagger",
+        "image": "moonshadow.jpg.jpe",
+        "description": "A mysterious dark weapon specializing in rapid strikes and shadow energy.",
+        "abilities": ["Shadow Attacks", "Rapid Strikes", "Dark Damage"]
+    },
+    {
+        "id": "shadow-scythe",
+        "name": "Shadow Scythe",
+        "rank": "SSR",
+        "rarity": "SSR",
+        "element": "Dark",
+        "type": "Scythe",
+        "image": "shadow-scythe.jpg.jpe",
+        "description": "A powerful scythe infused with destructive dark energy.",
+        "abilities": ["Dark Energy", "Sweeping Attacks", "Critical Damage"]
+    },
+    {
+        "id": "thetis-grimoire",
+        "name": "Thetis Grimoire",
+        "rank": "SSR",
+        "rarity": "SSR",
+        "element": "Water",
+        "type": "Grimoire",
+        "image": "thetis-grimoire.jpg.jpe",
+        "description": "A magical grimoire capable of unleashing powerful water and freezing attacks.",
+        "abilities": ["Water Magic", "Freezing Attacks", "Area Damage"]
+    },
+    {
+        "id": "vulcans-rage",
+        "name": "Vulcan's Rage",
+        "rank": "SSR",
+        "rarity": "SSR",
+        "element": "Fire",
+        "type": "Sword",
+        "image": "vulcans-rage.jpg.jpe",
+        "description": "A destructive weapon infused with intense flames.",
+        "abilities": ["Fire Damage", "Flame Attacks", "Explosive Strikes"]
+    }
+]

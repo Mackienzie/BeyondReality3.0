@@ -1,0 +1,164 @@
+[
+    {
+        "id": "bellion",
+        "name": "Bellion",
+        "rank": "Grand Marshal",
+        "element": "Dark",
+        "role": "Fighter",
+        "tier": "S",
+        "image": "bellion.jpg.jpe",
+        "description": "The Grand Marshal of the Shadow Army and one of the most powerful soldiers inherited from the original Shadow Monarch.",
+        "abilities": [
+            "Master Swordsmanship",
+            "Shadow Army Command",
+            "Enhanced Strength",
+            "Exceptional Combat Speed"
+        ]
+    },
+    {
+        "id": "beru",
+        "name": "Beru",
+        "rank": "Marshal",
+        "element": "Dark",
+        "role": "Assassin",
+        "tier": "S",
+        "image": "beru.jpg.jpe",
+        "description": "The former Ant King of Jeju Island who became one of Sung Jinwoo's most powerful and loyal shadow soldiers.",
+        "abilities": [
+            "Enhanced Speed",
+            "Flight",
+            "Healing",
+            "Enhanced Strength",
+            "Claw Attacks"
+        ]
+    },
+    {
+        "id": "igris",
+        "name": "Igris",
+        "rank": "Marshal",
+        "element": "Dark",
+        "role": "Fighter",
+        "tier": "S",
+        "image": "igris.jpg.jpe",
+        "description": "A legendary knight and one of Sung Jinwoo's earliest and most loyal shadow soldiers.",
+        "abilities": [
+            "Master Swordsmanship",
+            "Enhanced Speed",
+            "Enhanced Strength",
+            "Knight Combat"
+        ]
+    },
+    {
+        "id": "greed",
+        "name": "Greed",
+        "rank": "General",
+        "element": "Dark",
+        "role": "Fighter",
+        "tier": "A",
+        "image": "greed.jpg.jpe",
+        "description": "The shadow extracted from Hwang Dongsoo, possessing considerable physical strength and close-combat abilities.",
+        "abilities": [
+            "Enhanced Strength",
+            "Physical Reinforcement",
+            "Close Combat"
+        ]
+    },
+    {
+        "id": "tusk",
+        "name": "Tusk",
+        "rank": "General",
+        "element": "Dark",
+        "role": "Mage",
+        "tier": "S",
+        "image": "tusk.jpg.jpe",
+        "description": "A powerful high orc shaman formerly known as Kargalgan who serves as one of the Shadow Army's strongest magical combatants.",
+        "abilities": [
+            "Fire Magic",
+            "Area Attacks",
+            "Magical Enhancement",
+            "Body Enlargement",
+            "Barrier Magic"
+        ]
+    },
+    {
+        "id": "iron",
+        "name": "Iron",
+        "rank": "Elite Knight",
+        "element": "Dark",
+        "role": "Tank",
+        "tier": "A",
+        "image": "iron.jpg.jpe",
+        "description": "A heavily armored shadow soldier extracted from Kim Chul who specializes in defense and attracting enemy attention.",
+        "abilities": [
+            "Taunt",
+            "Shield Defense",
+            "Enhanced Durability",
+            "Heavy Weapon Combat"
+        ]
+    },
+    {
+        "id": "tank",
+        "name": "Tank",
+        "rank": "Knight",
+        "element": "Dark",
+        "role": "Tank",
+        "tier": "B",
+        "image": "tank.jpg.jpe",
+        "description": "A massive ice bear transformed into a loyal shadow soldier after Sung Jinwoo's encounter with the Red Gate.",
+        "abilities": [
+            "Enhanced Strength",
+            "Physical Defense",
+            "Claw Attacks",
+            "Charging Attacks"
+        ]
+    },
+    {
+        "id": "kaisel",
+        "name": "Kaisel",
+        "rank": "Knight",
+        "element": "Dark",
+        "role": "Support",
+        "tier": "A",
+        "image": "kaisel.jpg.jpe",
+        "description": "A flying wyvern shadow that serves as Sung Jinwoo's personal aerial transportation.",
+        "abilities": [
+            "Flight",
+            "Aerial Transportation",
+            "Enhanced Mobility",
+            "Aerial Combat"
+        ]
+    },
+    {
+        "id": "jima",
+        "name": "Jima",
+        "rank": "Elite Knight",
+        "element": "Dark",
+        "role": "Fighter",
+        "tier": "A",
+        "image": "jima.jpg.jpe",
+        "description": "A powerful naga shadow soldier possessing impressive physical strength and the ability to enlarge its body.",
+        "abilities": [
+            "Body Enlargement",
+            "Enhanced Strength",
+            "Spear Combat",
+            "Physical Reinforcement"
+        ]
+    },
+    {
+        "id": "kargalgan",
+        "name": "Kargalgan",
+        "rank": "Dungeon Boss",
+        "element": "Dark",
+        "role": "Mage",
+        "tier": "A",
+        "image": "kargalgan.jpg.jpe",
+        "description": "The original high orc shaman who later became the shadow soldier known as Tusk. This entry represents his original form before shadow extraction.",
+        "abilities": [
+            "Fire Magic",
+            "Barrier Magic",
+            "High Orc Command",
+            "Body Enlargement",
+            "Magical Enhancement"
+        ]
+    }
+]

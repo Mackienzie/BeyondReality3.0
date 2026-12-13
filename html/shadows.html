@@ -1,0 +1,48 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Shadow Army | ShadowDB</title>
+
+    <link rel="stylesheet" href="../styles/database.css">
+    <script src="../scripts/database.js" defer></script>
+</head>
+
+<body>
+
+<header id="site-header"></header>
+
+<main class="container">
+
+    <p class="eyebrow">Monarch Archives</p>
+
+    <h1>Shadow Army</h1>
+
+    <p class="subtitle">
+        Explore the soldiers commanded by the Shadow Monarch.
+    </p>
+
+    <div class="filters">
+        <input type="search"
+               id="catalog-search"
+               placeholder="Search shadow soldiers..."
+               aria-label="Search shadow soldiers">
+    </div>
+
+    <div class="grid"
+         id="catalog"
+         data-file="shadows.json">
+        Loading shadow soldiers...
+    </div>
+
+</main>
+
+<footer id="site-footer"></footer>
+
+</body>
+</html>
